@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- A template: Scripts/build-app.sh replaces @NAME@ and @BUNDLE_ID@ with the
+     values in Packaging/brand.sh. -->
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>@NAME@</string>
+    <key>CFBundleDisplayName</key>
+    <string>@NAME@</string>
+    <key>CFBundleIdentifier</key>
+    <string>@BUNDLE_ID@</string>
+    <key>CFBundleExecutable</key>
+    <string>@NAME@</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.utilities</string>
+    <!-- A menu bar app: no Dock icon until its window is opened. -->
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <!-- Shown by macOS the first time @NAME@ reads one of these folders. -->
+    <key>NSDownloadsFolderUsageDescription</key>
+    <string>@NAME@ reads your Downloads folder to organise it and to look for duplicate files, when you ask it to.</string>
+    <key>NSDocumentsFolderUsageDescription</key>
+    <string>@NAME@ reads your Documents folder to organise it and to look for duplicate files, when you ask it to.</string>
+    <key>NSDesktopFolderUsageDescription</key>
+    <string>@NAME@ reads your Desktop folder to organise it and to look for duplicate files, when you ask it to.</string>
+    <key>NSRemovableVolumesUsageDescription</key>
+    <string>@NAME@ reads folders you choose on external disks to organise them and to look for duplicate files.</string>
+    <key>NSNetworkVolumesUsageDescription</key>
+    <string>@NAME@ reads folders you choose on network disks to organise them and to look for duplicate files.</string>
+</dict>
+</plist>
